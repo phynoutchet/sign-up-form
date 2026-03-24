@@ -1,0 +1,126 @@
+.page {
+    display: flex;
+    justify-content: center;
+    background-color: black;
+    height: 630px;
+    
+}
+
+img {
+    height: 600px;
+    width: 300px;
+}
+
+.container1 {
+    position: relative;
+    height: 600px;
+    width: 300px;
+}
+.image {
+   
+    height: 600px;
+    width: 300px;
+    position: relative;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.odin-logo {
+    width: 300px;
+    height: 80px;
+    margin-top: 110px;
+    background-color: black;
+    opacity: 50%;
+    position: absolute;
+    z-index: 10;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-family: "Momo Signature", cursive;
+}
+.container2 {
+    background-color: white;
+    width: 600px;
+    height: 600px;
+}
+
+h4 {
+    margin: 2px;
+}
+
+.content1 {
+    align-content: center;
+    height: 185px;
+    background-color: rgb(235, 243, 243);
+    font-weight: 600;
+}
+
+.content2 {
+     height: 230px;
+   
+}
+
+.content3 {
+   height: 185px;
+   background-color: rgb(235, 243, 243);
+    font-size: 12px;
+}
+
+form {
+    width: 600px;
+    height: 200px;
+   
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; 
+    align-items: flex-start;
+
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    height: 15px;
+    width: 190px;
+    margin: 6px;
+    
+}
+
+button {
+    background-color: #596D48;
+    height: 25px;
+    width: 100px;
+    margin-top: 18px;
+    margin-left: 25px;
+    border-radius: 5px;
+    font-size: 10px;
+    color: white;
+}
+
+p {
+    margin-left: 25px;
+}
+
+a {
+    color: #596D48;
+}
+
+input {
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+input:focus {
+    border-color: blue;
+    box-shadow: 2px 2px 5px lightblue;
+}
+
+input[type="password"]:invalid {
+    border-color: red;
+}
